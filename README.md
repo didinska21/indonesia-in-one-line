@@ -19,3 +19,9 @@ This writes the line to `/output/entry.txt` as UTF-8 with no trailing newline, c
 ## How it was chosen
 
 Eight candidate lines were drafted and scored against the judge's five criteria in strict order — plainly promoting Indonesia first, then one concrete sensory scene, then the pull to book now, then tightness, then freshness. The winning line anchors on one specific, surprising detail only Pink Beach has — the sand itself is pink, even the grains stuck to your ankles — and turns the scene into a plan ("your next beach day") before the direct pull to book.
+
+## The line
+
+> On Komodo's Pink Beach, Indonesia, even the sand stuck to your wet ankles is pink. Make that your next beach day. Book now.
+
+123 characters — one concrete scene, no adjectives stacked, no travel-ad clichés.
